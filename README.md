@@ -35,7 +35,7 @@ ax.set_title("East Asian Countries", fontsize=14)
 ax.set_axis_off()
 plt.show()
 ```
-[plot](countries_east_asian.png)
+![plot](countries_east_asian.png)
 ```
 data = {
     "city": ["Beijing", "Tokyo", "Seoul"],
@@ -59,4 +59,4 @@ ax.set_title("East Asia with Capital Cities")
 ax.set_axis_off()
 plt.show()
 ```
-[plot](countries_w_capitals.png)
+![plot](countries_w_capitals.png)
